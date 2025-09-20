@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuietQuest</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🗺️ QuietQuest</h1>
+            <p>Discover hidden gems and underrated places</p>
+        </div>
+        
+        <div class="search-section">
+            <div class="input-group">
+                <input type="text" id="locationInput" placeholder="Enter a city or landmark..." />
+                <div class="api-key-section">
+                    <input type="password" id="apiKeyInput" placeholder="Enter your Gemini API key..." />
+                    <small>Your API key is stored locally and never shared</small>
+                </div>
+            </div>
+            <button id="searchBtn" class="search-btn">Find Hidden Gems</button>
+        </div>
+        
+        <div id="loadingDiv" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Discovering hidden gems...</p>
+        </div>
+        
+        <div id="errorDiv" class="error hidden">
+            <p id="errorMessage"></p>
+        </div>
+        
+        <div id="resultsDiv" class="results hidden">
+            <h3>Hidden Gems Found:</h3>
+            <div id="placesList" class="places-list"></div>
+        </div>
+        
+        <div class="footer">
+            <p>Powered by Gemini AI</p>
+        </div>
+    </div>
+    
+    <script src="popup.js"></script>
+</body>
+</html>
